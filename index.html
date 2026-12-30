@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deccan Flora — Colour Options A B C D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Outfit,system-ui,sans-serif;background:#111;color:#eee;overflow-x:clip}
+.intro{padding:28px 20px;text-align:center}.intro h1{font-family:"Playfair Display",serif;font-size:30px}.intro p{opacity:.75;margin-top:6px}
+.opt{--deep:#222;--mid:#333;--accent:#c9a24b;--accent2:#e8cf9a;--cream:#f7efe3;--ink:#222;--soft:rgba(255,255,255,.12);position:relative;overflow:hidden;background:var(--deep);color:var(--cream);margin:0 0 8px}
+.opt.light{color:var(--ink)}
+.label{position:relative;z-index:5;margin:14px 0 14px 14px;display:inline-block;background:#fff;color:#111;font-weight:800;padding:10px 16px;border-radius:999px;font-size:14px;letter-spacing:.08em;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.label small{display:block;font-weight:600;letter-spacing:0;opacity:.65}
+.topbar{background:rgba(0,0,0,.28);padding:10px 20px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;gap:10px}
+.light .topbar{background:var(--ink);color:var(--cream)}
+.topbar b{color:var(--accent2)} .light .topbar b{color:var(--accent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;background:color-mix(in srgb,var(--cream) 96%,transparent);color:var(--ink)}
+.nav img{height:38px;background:#fff;border-radius:8px;padding:3px 6px}
+.nav .links{display:none;gap:26px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.nav .links span:first-child{color:var(--accent);border-bottom:3px solid var(--accent);padding-bottom:4px}
+.cta-nav{background:var(--accent);color:#fff;padding:11px 20px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.hero{position:relative;padding:56px 20px 64px}
+.hero .bg{position:absolute;inset:0}.hero .bg img{width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 20%,color-mix(in srgb,var(--deep) 82%,transparent) 60%,color-mix(in srgb,var(--mid) 35%,transparent)),linear-gradient(0deg,var(--deep),transparent 55%)}
+.light .hero .bg img{opacity:.16}.light .hero .bg::after{background:linear-gradient(90deg,var(--cream) 30%,color-mix(in srgb,var(--cream) 70%,transparent))}
+.hero-in{position:relative;display:grid;gap:40px;max-width:1200px;margin:auto;align-items:center}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--accent);color:var(--accent2);padding:8px 16px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;background:var(--soft)}
+.light .badge{color:var(--accent);background:#fff}
+.dot{width:8px;height:8px;border-radius:50%;background:#39b54a}.dot2{background:#fcb040}
+h2{font-family:"Playfair Display",serif;font-size:52px;line-height:.98;font-weight:600;margin-top:24px}
+h2 em{color:var(--accent2)} .light h2 em{color:var(--accent)}
+.lede{margin-top:22px;font-size:17px;line-height:1.65;opacity:.88;max-width:560px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{padding:15px 28px;border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.btn-solid{background:var(--accent);color:#fff;box-shadow:0 18px 40px -12px var(--accent)}
+.btn-ghost{border:2px solid var(--accent2);color:var(--accent2)} .light .btn-ghost{border-color:var(--accent);color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{background:var(--soft);padding:9px 16px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.light .chip{background:#fff;border:1px solid #e5d9c8}
+.arch{position:relative;max-width:440px;margin:auto;width:100%}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 28px 28px;border:4px solid var(--accent);display:block}
+.float{position:absolute;background:var(--cream);color:var(--ink);border-radius:22px;padding:14px 18px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.float small{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.float p{font-family:"Playfair Display",serif;font-size:19px;font-weight:600;margin-top:3px}
+.f1{left:-6px;bottom:52px}.f2{right:-4px;top:34px;background:var(--accent);color:#fff}.f2 small{color:#fff;opacity:.85}
+.marquee{background:var(--accent);color:#fff;padding:14px 0;font-family:"Playfair Display",serif;font-style:italic;font-size:20px;white-space:nowrap;overflow:hidden;text-align:center}
+.cards{display:grid;gap:16px;padding:36px 20px 52px;max-width:1200px;margin:auto}
+.card{background:color-mix(in srgb,var(--cream) 97%,transparent);color:var(--ink);border-radius:26px;overflow:hidden}
+.card img{width:100%;height:170px;object-fit:cover;display:block}
+.card div{padding:20px}.card small{color:var(--accent);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:11px}
+.card h3{font-family:"Playfair Display",serif;font-size:27px;margin:6px 0}.card p{opacity:.75;line-height:1.55}
+.swatches{display:flex;gap:8px;padding:0 20px 30px;max-width:1200px;margin:auto}
+.sw{flex:1;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+@media(min-width:900px){.hero-in{grid-template-columns:1.1fr .9fr}h2{font-size:88px}.nav .links{display:flex}.cards{grid-template-columns:repeat(3,1fr)}.hero{padding:80px 40px 90px}}
+/* A burgundy wine + cream + gold */
+.A{--deep:#2b0e16;--mid:#5c1a2e;--accent:#b98a2f;--accent2:#e3c078;--cream:#f7efe3;--ink:#2b141b}
+/* B ivory + rose + charcoal */
+.B{--deep:#faf6ef;--mid:#f1e4d8;--accent:#a62b3f;--accent2:#c94f63;--cream:#faf6ef;--ink:#26221f;--soft:#fff}
+/* C deep navy + cream + amber */
+.C{--deep:#0a1628;--mid:#132a4a;--accent:#c98a2d;--accent2:#e8b45a;--cream:#f6efe1;--ink:#101c2c}
+/* D terracotta + cream + olive */
+.D{--deep:#33190e;--mid:#7a3420;--accent:#b5522c;--accent2:#e0a458;--cream:#f8eedd;--ink:#2e1a10}
+.D .marquee{background:#6b7248}
+</style></head><body>
+<div class="intro"><h1>Deccan Flora — Colour Options</h1><p>Same hero, same fonts (Playfair + Outfit). Scroll A → B → C → D, pick one.</p></div>
+<script>
+const opts=[
+ ['A','Burgundy / Wine + Cream + Gold','A'],
+ ['B','Ivory + Rose + Charcoal','B light'],
+ ['C','Deep Navy + Cream + Amber','C'],
+ ['D','Warm Terracotta + Cream + Olive','D']];
+document.write(opts.map(([L,name,cls])=>`
+<section class="opt ${cls}" id="${L}">
+ <div class="label">OPTION ${L}<small>${name}</small></div>
+ <div class="topbar"><span>◎ Kundalahalli Gate, Bengaluru</span><span>Open 9 AM – 7 PM · Sat &amp; Sun available</span><b>+91 8971418182</b></div>
+ <div class="nav"><img src="img/logo.png" alt="DFX logo"><div class="links"><span>Home</span><span>Flowers</span><span>Process</span><span>Export</span><span>Contact</span></div><span class="cta-nav">Export enquiry</span></div>
+ <div class="hero"><div class="bg"><img src="img/hero-roses.webp" alt=""></div>
+  <div class="hero-in"><div>
+   <span class="badge"><span class="dot"></span><span class="dot dot2"></span> Bengaluru · Karnataka · India</span>
+   <h2>Fresh cut flowers,<br><em>flown from<br>the Deccan.</em></h2>
+   <p class="lede">Export-grade Dutch roses, lotus, jasmine and seasonal blooms — harvested fresh, graded, pre-cooled and packed for air shipment to the Gulf, Singapore, Malaysia and beyond.</p>
+   <div class="btns"><a class="btn btn-solid" href="#">Send export enquiry →</a><a class="btn btn-ghost" href="#">See our flowers</a></div>
+   <div class="chips"><span class="chip">✈ Gulf</span><span class="chip">✈ Singapore</span><span class="chip">✈ Malaysia</span><span class="chip">✈ International markets</span></div>
+  </div>
+  <div class="arch"><img src="img/pink-roses.webp" alt="Fresh pink Dutch roses">
+   <div class="float f1"><small>❄ Cold-chain packed</small><p>Harvest → pre-cool → air</p></div>
+   <div class="float f2"><small>Now exporting</small><p>Dutch Roses · Lotus · Jasmine</p></div>
+  </div></div></div>
+ <div class="marquee">Dutch Roses ✿ Lotus ✿ Jasmine ✿ Seasonal Blooms ✿ Cold-Chain Packed ✿ Air Shipment</div>
+ <div class="cards">
+  <div class="card"><img src="img/roses-close.webp" alt=""><div><small>Cut flowers</small><h3>Dutch Roses</h3><p>Export-grade roses, sorted by stem length and bundled in sleeves.</p></div></div>
+  <div class="card"><img src="img/pink-roses.webp" alt=""><div><small>Fresh blooms</small><h3>Lotus &amp; Jasmine</h3><p>Harvested fresh, handled cold, packed for air shipment.</p></div></div>
+  <div class="card"><img src="img/hero-roses.webp" alt=""><div><small>Export</small><h3>Packed for Air</h3><p>Corrugated export boxes labelled with stem count and weight.</p></div></div>
+ </div>
+ <div class="swatches"><span class="sw" style="background:var(--deep)"></span><span class="sw" style="background:var(--mid)"></span><span class="sw" style="background:var(--accent)"></span><span class="sw" style="background:var(--accent2)"></span><span class="sw" style="background:var(--cream)"></span></div>
+</section>`).join(''));
+</script></body></html>
